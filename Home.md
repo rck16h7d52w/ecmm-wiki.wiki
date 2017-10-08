@@ -1,4 +1,11 @@
-Welcome to the ecmm-wiki wiki!
+* # [[resources|resources]] 
+    * ## Filler 
+    * ## Filler
+    * ## Filler
 
-Let me start by just typing up
-To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]] will link to the internal reference internal-ref.
+* # [[projects|projects]] 
+    * ## [[ECMM Work|ECMM Work]]
+    * ## Filler
+    * ## Filler
+    * ## Filler
+
