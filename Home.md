@@ -1,3 +1,4 @@
 Welcome to the ecmm-wiki wiki!
 
-![My Unicorn](https://github.com/unicorn.png)
+Let me start by just typing up
+To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]] will link to the internal reference internal-ref.
