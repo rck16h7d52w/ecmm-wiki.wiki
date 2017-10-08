@@ -6,6 +6,6 @@
 
 * # Projects
     * ## [[ECMM Work|ECMM Work]]
-    * ## Filler
+    * ## [[Journal|Journal]]
     * ## Filler
 
